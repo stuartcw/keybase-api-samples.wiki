@@ -9,7 +9,7 @@
 ## COMMANDS:
 *   add-bot-member		Add a bot or a restricted bot to a conversation.
 *    add-to-channel		Add one or more users to a channel
-*    api				JSON API
+*    [api](keybase-chat-api)				JSON API
 *    api-listen			Listen and print incoming chat actions in JSON format
 *    bot-member-settings		View or modify a restricted bot's isolation settings.
 *    clear-commands		Clear any advertised commands for the logged-in user.
