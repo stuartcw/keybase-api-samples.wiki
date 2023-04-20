@@ -1,6 +1,6 @@
 # List Inbox
 
-[sample](samples/chat/api/list)
+[sample](https://github.com/stuartcw/keybase-api-samples/samples/chat/api/list)
 
 Returns a JSON list of object which include information about a each conversation channel. Here is a breakdown of the fields in the JSON:
 
