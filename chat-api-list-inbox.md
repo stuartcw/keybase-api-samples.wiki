@@ -1,5 +1,7 @@
 # List Inbox
 
+Lists your chats, with info on which ones have unread messages.
+
 [sample](https://github.com/stuartcw/keybase-api-samples/blob/main/samples/chat/api/list)
 
 Returns a JSON list of object which include information about a each conversation channel. Here is a breakdown of the fields in the JSON:
