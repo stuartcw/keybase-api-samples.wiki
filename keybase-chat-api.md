@@ -11,7 +11,7 @@
 
 ## EXAMPLES:
 
-List inbox:
+[List inbox](chat-api-list-inbox):
 ```{"method": "list"}```
 
 Read a conversation:
